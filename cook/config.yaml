@@ -1,11 +1,9 @@
-name: "CookCLI"
+name: "Hello cook"
+description: "My first real app!"
 version: "1.0.0"
-slug: "cookcli"
-description: "Cooklang CLI"
+slug: "hello_cook"
 init: false
 arch:
-  - arm64
+  - aarch64
   - amd64
-image: "ghcr.io/cooklang/cookcli"
-ports:
-  9080/tcp:9080
+
