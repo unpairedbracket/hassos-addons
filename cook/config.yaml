@@ -1,6 +1,6 @@
 name: "Hello cook"
 description: "My first real app!"
-version: "1.0.0"
+version: "0.43.0"
 slug: "hello_cook"
 init: false
 arch:
