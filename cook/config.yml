@@ -1,0 +1,8 @@
+name: "CookCLI"
+version: "0.0.1"
+slug: "cookcli"
+description: "Cooklang CLI"
+init: false
+ports:
+  9080/tcp:9080
+image: "ghcr.io/cooklang/cookcli:0.43.0"
