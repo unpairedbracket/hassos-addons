@@ -1,8 +1,11 @@
 name: "CookCLI"
-version: "0.0.1"
+version: "1.0.0"
 slug: "cookcli"
 description: "Cooklang CLI"
 init: false
+arch:
+  - arm64
+  - amd64
+image: "ghcr.io/cooklang/cookcli"
 ports:
   9080/tcp:9080
-image: "ghcr.io/cooklang/cookcli:0.43.0"
