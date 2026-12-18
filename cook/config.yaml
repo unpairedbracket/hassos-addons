@@ -7,3 +7,5 @@ arch:
   - aarch64
   - amd64
 image: ghcr.io/cooklang/cookcli
+ports:
+  9080/tcp: 9080
