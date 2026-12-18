@@ -1,7 +1,7 @@
-name: "Hello cook"
-description: "My first real app!"
+name: "Cooklang server"
+description: "Cooklang CLI app"
 version: "0.43.0"
-slug: "hello_cook"
+slug: "cookcli"
 init: false
 arch:
   - aarch64
